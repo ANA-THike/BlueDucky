@@ -1,4 +1,4 @@
-# BlueDucky 🦆
+# 🦆 BlueDucky
 
 ### ESP32-Based Bluetooth HID Keyboard
 
@@ -9,12 +9,6 @@ Using Bluetooth Low Energy (BLE), the ESP32 connects to a compatible computer an
 Designed for experimentation, automation, and learning about Bluetooth HID technology.
 
 ---
-
-<p align="center">
-  <img src="Img/blueducky-workflow.png"
-       alt="BlueDucky project overview"
-       width="800">
-</p>
 
 ## ✨ Features
 
@@ -28,22 +22,34 @@ Designed for experimentation, automation, and learning about Bluetooth HID techn
 
 ---
 
+## 🦆 How BlueDucky Works
+
+BlueDucky turns your ESP32 into a wireless Bluetooth keyboard. Connect it to your computer, press the button, and let it send your predefined keyboard inputs!
+
+<p align="center">
+  <img src="https://github.com/ANA-THike/BlueDucky/blob/main/Img/BlueDucky%20ESP32%20Bluetooth%20Keyboard%20Guide.png"
+       alt="BlueDucky ESP32 Bluetooth Keyboard Overview"
+       width="800">
+</p>
+
+---
+
 ## 📸 Hardware Requirements
 
-| Component    | Description                  |
-| ------------ | ---------------------------- |
-| ESP32-WROOM  | NodeMCU-32 development board |
-| Push Button  | Physical input trigger       |
-| USB Cable    | Programming and power        |
-| Jumper Wires | Hardware connections         |
+| Component | Description |
+|---|---|
+| ESP32-WROOM | NodeMCU-32 development board |
+| Push Button | Physical input trigger |
+| USB Cable | Programming and power |
+| Jumper Wires | Hardware connections |
 
 ### Hardware Connections
 
-| Component    | ESP32 GPIO |
-| ------------ | ---------- |
-| Push Button  | GPIO 15    |
-| Built-in LED | GPIO 2     |
-| Button GND   | GND        |
+| Component | ESP32 GPIO |
+|---|---|
+| Push Button | GPIO 15 |
+| Built-in LED | GPIO 2 |
+| Button GND | GND |
 
 **Button wiring:**
 
@@ -63,7 +69,7 @@ The firmware uses the ESP32's internal pull-up resistor (`INPUT_PULLUP`).
 
 **ESP32-BLE-Keyboard**
 
-Repository: [https://github.com/T-vK/ESP32-BLE-Keyboard](https://github.com/T-vK/ESP32-BLE-Keyboard)
+Repository: https://github.com/T-vK/ESP32-BLE-Keyboard
 
 ### Installing the Library
 
@@ -93,12 +99,12 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 ### Recommended Settings
 
-| Setting          | Configuration    |
-| ---------------- | ---------------- |
-| Board            | ESP32 Dev Module |
-| Upload Speed     | 115200           |
-| Partition Scheme | Default          |
-| Programmer       | Default          |
+| Setting | Configuration |
+|---|---|
+| Board | ESP32 Dev Module |
+| Upload Speed | 115200 |
+| Partition Scheme | Default |
+| Programmer | Default |
 
 ---
 
@@ -157,10 +163,10 @@ When the button is pressed, the firmware detects the LOW state and triggers the 
 
 The onboard LED indicates the connection state.
 
-| LED State | Meaning                          |
-| --------- | -------------------------------- |
-| Blinking  | Waiting for Bluetooth connection |
-| ON        | Bluetooth keyboard connected     |
+| LED State | Meaning |
+|---|---|
+| Blinking | Waiting for Bluetooth connection |
+| ON | Bluetooth keyboard connected |
 
 ---
 
@@ -197,18 +203,18 @@ The keyboard sequence should only be tested on computers you own or have permiss
 
 ## 📌 Project Specifications
 
-| Specification           | Details              |
-| ----------------------- | -------------------- |
-| Project Name            | BlueDucky            |
-| Platform                | ESP32-WROOM          |
-| Communication           | Bluetooth Low Energy |
-| Device Type             | HID Keyboard         |
-| Input                   | Physical Push Button |
-| Status Output           | Built-in LED         |
-| Trigger Pin             | GPIO 15              |
-| LED Pin                 | GPIO 2               |
-| Development Environment | Arduino IDE          |
-| Programming Language    | C++                  |
+| Specification | Details |
+|---|---|
+| Project Name | BlueDucky |
+| Platform | ESP32-WROOM |
+| Communication | Bluetooth Low Energy |
+| Device Type | HID Keyboard |
+| Input | Physical Push Button |
+| Status Output | Built-in LED |
+| Trigger Pin | GPIO 15 |
+| LED Pin | GPIO 2 |
+| Development Environment | Arduino IDE |
+| Programming Language | C++ |
 
 ---
 
@@ -245,4 +251,4 @@ See the `LICENSE` file for details.
 
 ---
 
-**BlueDucky** – A small ESP32 project exploring the possibilities of Bluetooth HID automation.
+**BlueDucky** – A small ESP32 project exploring the possibilities of Bluetooth HID automation. 🦆
