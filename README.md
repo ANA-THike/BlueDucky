@@ -10,6 +10,12 @@ Designed for experimentation, automation, and learning about Bluetooth HID techn
 
 ---
 
+<p align="center">
+  <img src="Img/blueducky-workflow.png"
+       alt="BlueDucky project overview"
+       width="800">
+</p>
+
 ## ✨ Features
 
 - **Bluetooth HID Emulation** – Emulates a wireless Bluetooth keyboard.
